@@ -839,7 +839,7 @@ export function rootLandingHtml(origin: string): string {
     }
   </style>
   <!-- Vercel Web Analytics -->
-  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+  <script type="module" src="/js/vercel-analytics.js"></script>
   <!-- End Vercel Web Analytics -->
 </head>
 <body>
