@@ -279,7 +279,12 @@ export default {
           });
         }
 
-        return new Response(request.method === 'HEAD' ? null : rootLandingHtml(url.origin), {
+        // Keep the worker-served iframe at the tested minimum height.
+        const landingHtml = rootLandingHtml(url.origin).replace(
+          'min-height: 640px;',
+          'min-height: 672px;',
+        );
+        return new Response(request.method === 'HEAD' ? null : landingHtml, {
           status: 200,
           headers: {
             'content-type': 'text/html; charset=utf-8',
