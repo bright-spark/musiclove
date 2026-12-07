@@ -838,6 +838,9 @@ export function rootLandingHtml(origin: string): string {
       .nav-layer { background: var(--bg); }
     }
   </style>
+  <!-- Vercel Web Analytics -->
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+  <!-- End Vercel Web Analytics -->
 </head>
 <body>
   <a class="skip" href="#listen">Skip to live radio</a>
