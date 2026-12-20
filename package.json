@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "http-server": "^14.1.1",
-    "wrangler": "^4.171.1"
+    "wrangler": "^4.175.0"
   },
   "engines": {
     "node": ">=24"
